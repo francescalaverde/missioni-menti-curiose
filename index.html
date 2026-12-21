@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#183c48"><title>Missioni per menti curiose</title>
+<style>
+:root{--ink:#163843;--muted:#60757b;--paper:#f7f5ef;--white:#fff;--line:#dce4df;--teal:#176d6c;--green:#acd8bd;--yellow:#f6cb70;--navy:#183c48;--red:#c64046;--shadow:0 12px 32px #1c3e4110}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #d5982e;outline-offset:3px}button:disabled{opacity:.42;cursor:not-allowed}button{border:0}.shell{max-width:1180px;margin:auto;padding:0 28px 40px}.top{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.03em}.brandmark{width:38px;height:38px;display:grid;place-items:center;background:var(--navy);color:#fff;border-radius:12px;font-size:23px}.top-actions{display:flex;align-items:center;gap:8px}.btn,.ghost,.iconbtn{border-radius:12px;padding:12px 18px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:7px;line-height:1.25}.btn{background:var(--teal);color:white;box-shadow:0 3px 0 #0d5555}.btn:hover:not(:disabled){background:#105b5b}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}.ghost:hover{background:#e8f3ec}.iconbtn{background:none;color:var(--ink);padding:10px;font-size:20px}.small{font-size:13px;padding:9px 13px}.muted{color:var(--muted)}.mini{font-size:13px}.hero{position:relative;background:var(--navy);color:#fff;border-radius:26px;padding:42px 44px;overflow:hidden;display:grid;grid-template-columns:1.6fr 1fr;gap:35px;align-items:center}.hero:after{content:"";position:absolute;right:-110px;top:-150px;width:420px;height:420px;border-radius:50%;border:65px solid #29515c;opacity:.65;pointer-events:none}.hero>*{position:relative;z-index:1}.eyebrow{font-size:12px;letter-spacing:.15em;font-weight:800;text-transform:uppercase;color:#b8deda;margin:0 0 12px}.hero h1{font-size:clamp(34px,4.6vw,57px);letter-spacing:-.055em;line-height:1.03;margin:0 0 18px;max-width:650px}.hero p{color:#dcebe7;max-width:530px;font-size:17px;margin:0 0 22px}.hero .btn{background:var(--yellow);color:#203b40;box-shadow:0 3px 0 #ce9c37}.hero-art{display:grid;grid-template-columns:repeat(3,60px);grid-template-rows:repeat(3,60px);gap:5px;transform:rotate(-9deg);justify-content:center}.arttile{border-radius:7px;background:#a7d6bc;overflow:hidden;position:relative}.arttile:nth-child(2n){background:#f6cb70}.arttile:nth-child(3n){background:#e5ebe0}.arttile:nth-child(2n):after{content:"";position:absolute;inset:0;background:#418d96;clip-path:polygon(0 0,100% 0,0 100%)}.arttile:nth-child(3n):after{content:"";position:absolute;inset:0;background:#e97f66;clip-path:polygon(0 0,100% 100%,0 100%)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 14px}.section-head h2{margin:0;font-size:25px;letter-spacing:-.04em}.progress{height:8px;border-radius:99px;background:#dce5dd;overflow:hidden}.progress>i{display:block;height:100%;background:#74ae92;border-radius:99px;transition:width .25s}.daygrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}.daycard{background:white;border:1px solid var(--line);border-radius:16px;padding:15px 11px;text-align:left;min-height:105px;display:flex;flex-direction:column;justify-content:space-between;gap:7px}.daycard:hover{border-color:var(--teal);transform:translateY(-2px)}.daycard.next{border:2px solid var(--teal);background:#edf7ef}.daycard.done{background:#e5f1e7}.daynum{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em}.daycard strong{font-size:16px;line-height:1.12;letter-spacing:-.025em}.daystatus{font-size:12px;color:var(--teal);font-weight:700}.footer{margin-top:24px;color:var(--muted);font-size:13px;text-align:center}.heading{display:flex;align-items:center;gap:15px;margin:10px 0 18px}.heading h1{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0;letter-spacing:-.045em}.heading .eyebrow{color:var(--teal);margin:0 0 6px}.stepbar{display:flex;gap:8px;margin:0 0 18px}.step{flex:1;background:#e4e9e3;border-radius:10px;padding:10px;text-align:center;font-size:13px;font-weight:700;color:var(--muted)}.step.active{background:var(--navy);color:white}.step.done{background:#d6eddb;color:#1c624c}.panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:var(--shadow)}.message{background:#ecf5ed;border:1px solid #cde2d3;border-radius:20px;padding:20px 24px;display:flex;align-items:start;gap:16px;margin-bottom:18px}.avatar{flex:0 0 45px;height:45px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:750;font-size:22px}.msgbody{flex:1}.msgbody p{margin:4px 0 7px;font-size:18px;line-height:1.55}.signature{font-weight:750;color:var(--teal);font-size:14px}.task-title{margin:0;font-size:25px;letter-spacing:-.03em;line-height:1.2}.lead{margin:6px 0 20px;color:var(--muted)}.task-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.task-label{font-size:14px;letter-spacing:.05em;text-transform:uppercase;font-weight:800;color:#52686c;margin-bottom:9px}.board-wrap{display:flex;flex-direction:column;align-items:center;min-width:0}.board{display:grid;width:min(100%,340px);aspect-ratio:var(--cols)/var(--rows);grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:repeat(var(--rows),minmax(0,1fr));border:3px solid #697579;background:#e9ebeb;overflow:hidden;touch-action:none}.board.model{border:2px solid #324548;background:white;gap:0;pointer-events:none}.cell{position:relative;display:grid;place-items:center;min-width:0;min-height:0;padding:0;border:1px solid #9fa8aa;background:#e9ebeb;border-radius:0;touch-action:none}.model .cell{border:0;background:#fff}.cell.occupied{background:#fff}.cell.selected{outline:3px solid #f0ad37;outline-offset:-3px;z-index:2}.cell.target{box-shadow:inset 0 0 0 4px #f0ad37}.tile{width:100%;height:100%;position:relative;overflow:hidden;display:grid;place-items:center;pointer-events:none}.tile .half{position:absolute;inset:0}.shape{display:block;position:relative;aspect-ratio:1;pointer-events:none}.shape.circle{border-radius:50%}.shape.triangle{clip-path:polygon(50% 4%,96% 95%,4% 95%)}.shape.big{width:86%}.shape.small{width:28%}.tray{margin:20px 0 10px;padding:15px;background:#f4f6f2;border:1px solid var(--line);border-radius:18px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;min-height:78px}.piece{width:clamp(42px,6.1vw,65px);aspect-ratio:1;border:1px solid #9ca9aa;background:white;position:relative;padding:0;border-radius:4px;box-shadow:0 2px 3px #153d4020;touch-action:none;user-select:none}.piece.selected{outline:3px solid #eba52a;outline-offset:2px}.piece:hover{border-color:#163843}.piece .tile{border-radius:3px}.piece.used{display:none}.dragghost{position:fixed;pointer-events:none;z-index:1000;opacity:.86;width:70px;height:70px;border:1px solid #677b7b;box-shadow:0 6px 18px #0003;transform:translate(-50%,-50%);border-radius:5px;overflow:hidden}.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px;margin:10px 0}.controls .ghost{padding:10px 14px}.feedback{background:#fff7e2;border:1px solid #ead8a8;border-radius:12px;padding:14px 16px;margin:16px 0}.feedback.good{background:#e6f4e7;border-color:#bfdec5}.feedback:empty{display:none}.bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}.clues{padding:17px 19px;background:#f6f4eb;border-radius:17px;border:1px solid #e8e1cf;margin:0;list-style:none;display:flex;flex-direction:column;gap:12px}.clues li{display:flex;gap:9px;align-items:start;font-size:17px;line-height:1.45}.clues li:before{content:"";flex:0 0 7px;height:7px;border-radius:50%;background:#d59e3b;margin-top:9px}.story{background:#edf4ee;border:1px solid #d0e3d5;border-radius:16px;padding:18px 22px;font-size:19px;line-height:1.6;margin:18px 0}.question{font-size:21px;font-weight:700;line-height:1.4;margin:16px 0}.answers{display:grid;gap:9px}.answer{border:1px solid #d5dfda;border-radius:13px;background:#fff;text-align:left;padding:13px 15px;color:var(--ink);font-size:16px;display:flex;align-items:center;gap:10px}.answer:hover{background:#f6f9f4}.answer.chosen{border:2px solid var(--teal);background:#edf7ee;padding:12px 14px}.radio{width:20px;height:20px;border-radius:50%;border:2px solid #9aaca7;flex:0 0 20px}.chosen .radio{border:6px solid var(--teal)}.meta-label{margin:18px 0 7px;font-weight:750;font-size:15px}.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.meta button{background:#fff;border:1px solid var(--line);border-radius:12px;text-align:left;padding:11px 12px;color:var(--ink);font-size:13px;line-height:1.35}.meta button strong{display:block;font-size:14px;margin-bottom:4px}.meta button.selected{border:2px solid var(--teal);background:#e6f5eb;padding:10px 11px}.meta button:nth-child(1) strong{color:#3868a1}.meta button:nth-child(2) strong{color:#956416}.meta button:nth-child(3) strong{color:#795c9e}textarea,input{border:1px solid #c4d2cb;border-radius:12px;padding:12px;width:100%;background:#fff;color:var(--ink)}textarea{resize:vertical;min-height:80px}.qprogress{display:flex;gap:5px;align-items:center}.qprogress i{height:8px;width:24px;background:#e0e7e0;border-radius:20px}.qprogress i.active{background:var(--teal)}.qprogress i.done{background:#7eb393}.finish{text-align:center;padding:40px 24px}.finish .celebration{display:grid;place-items:center;margin:auto;width:80px;height:80px;border-radius:50%;background:#e5f2e6;font-size:42px;color:var(--teal)}.finish h1{font-size:36px;margin:16px 0 6px;letter-spacing:-.04em}.finish .message{text-align:left;max-width:720px;margin:25px auto}.finish .bottom{justify-content:center}.dialog{width:min(90vw,480px);padding:24px;border:0;border-radius:20px;color:var(--ink);box-shadow:0 10px 50px #173b4677}.dialog::backdrop{background:#12333c99}.dialog h2{margin:0 0 8px}.dialog p{margin:0 0 13px}.dialog .controls{justify-content:flex-end}.hidden{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:850px){.daygrid{grid-template-columns:repeat(4,1fr)}.hero{padding:32px}.hero-art{grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px)}.shell{padding:0 18px 30px}.board{width:min(100%,290px)}}@media(max-width:560px){.top{min-height:68px}.top-actions .label{display:none}.hero{grid-template-columns:1fr;padding:25px;gap:0}.hero-art{display:none}.daygrid{grid-template-columns:repeat(3,1fr);gap:7px}.daycard{min-height:96px;padding:10px}.daycard strong{font-size:14px}.panel{padding:17px;border-radius:18px}.message{padding:15px;gap:10px}.avatar{flex-basis:35px;height:35px;font-size:18px}.msgbody p{font-size:16px}.heading{gap:9px}.step{font-size:11px;padding:8px 4px}.task-layout{gap:10px}.task-layout.spatial{grid-template-columns:1fr}.task-layout.spatial .board{width:min(100%,250px)}.task-label{font-size:11px}.clues{padding:14px}.clues li{font-size:16px}.board{border-width:3px}.meta{grid-template-columns:1fr}.meta button strong{display:inline;margin-right:5px}.story{font-size:17px;padding:15px}.question{font-size:19px}.top .brand{font-size:14px}.btn,.ghost{padding:12px 13px}.tray{gap:7px;padding:10px}.piece{width:47px}.bottom{justify-content:center}.finish{padding:26px 15px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* The spatial tray displays all 24 possibilities in fixed, size-separated rows. */
+.shape-tray{display:flex;flex-direction:column;align-items:stretch;gap:14px;padding:14px 18px}
+.shape-tray-row{display:flex;flex-direction:column;gap:7px;min-width:0}
+.shape-tray-label{font-size:13px;font-weight:800;letter-spacing:.04em;color:#52686c}
+.shape-options{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:7px;max-width:880px;width:100%;margin:auto}
+.shape-options .piece{width:100%;max-width:68px;justify-self:center}
+.shape-options .piece.used{display:block;cursor:default;opacity:.65;background:#e1e6e1;border-style:dashed;box-shadow:none}
+.shape-options .piece.used .tile{opacity:0}
+@media(max-width:600px){.shape-tray{padding:10px;gap:10px}.shape-options{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;max-width:400px}.shape-options .piece{max-width:54px}.shape-tray-label{font-size:12px}}
+</style>
+</head>
+<body><main id="app" class="shell"></main><dialog id="nameDialog" class="dialog"><form id="nameForm"><h2>Personalizza il saluto</h2><p>Il nome viene conservato solo in questo browser.</p><label for="nameInput">Come ti chiami?</label><input id="nameInput" maxlength="30" autocomplete="off" placeholder="Il tuo nome"><div class="controls"><button type="button" class="ghost" id="cancelName">Annulla</button><button type="submit" class="btn">Salva</button></div></form></dialog><script>
+"use strict";
+const COLORS={R:"#d74443",W:"#fffdf8",B:"#327bc3",G:"#67ae60",Y:"#f3cc3c"};
+const CN={R:"rosso",W:"bianco",B:"blu",G:"verde",Y:"giallo"};
+// Shape code: form, color, size. Mosaic codes: solid color or two colors + corner (0 TL, 1 TR, 2 BR, 3 BL).
+const spatial=[
+{r:2,c:2,a:["sGs","cBb","tRb","sYs"],cl:["Nell’angolo in alto a sinistra c’è un quadrato verde piccolo.","Alla sua destra c’è un cerchio blu grande.","Sotto il quadrato verde c’è un triangolo rosso grande.","Il quadrato giallo piccolo occupa la casella rimasta."]},
+{r:2,c:3,a:["tYb","cRs","sGb","sBs","tGb","cYb"],cl:["Il cerchio rosso piccolo è al centro della riga in alto.","Alla sua sinistra c’è un triangolo giallo grande.","Il quadrato verde grande si trova in alto a destra.","Sotto ciascuna forma trovi rispettivamente un quadrato blu piccolo, un triangolo verde grande e un cerchio giallo grande."]},
+{r:2,c:2,a:["cGb","tRs","sYb","cBs"],cl:["Il cerchio blu piccolo è nell’angolo in basso a destra.","Sopra di lui c’è un triangolo rosso piccolo.","Il quadrato giallo grande è accanto al cerchio blu, ma non sopra.","Il cerchio verde grande è nella sola casella libera."]},
+{r:2,c:3,a:["sRb","tBs","cGb","cYs","sGs","tRb"],cl:["Il triangolo blu piccolo è nella casella centrale della prima riga.","Il quadrato rosso grande è alla sua sinistra, il cerchio verde grande alla sua destra.","Sotto il quadrato rosso c’è il cerchio giallo piccolo.","Il triangolo rosso grande è sotto il cerchio verde.","Un quadrato verde piccolo si trova fra le due forme in basso."]},
+{r:3,c:3,a:["tRs","sGb","cBs","cYb","tBb","sRs","sYs","cGs","tYb"],cl:["Il triangolo blu grande è al centro della matrice.","Sopra di lui c’è il quadrato verde grande, sotto un cerchio verde piccolo.","A sinistra del quadrato verde c’è il triangolo rosso piccolo, a destra il cerchio blu piccolo.","A sinistra e a destra del centro si trovano rispettivamente un cerchio giallo grande e un quadrato rosso piccolo.","In basso a sinistra c’è un quadrato giallo piccolo; il triangolo giallo grande occupa l’altra casella."]},
+{r:2,c:3,a:["cRb","sYs","tGb","tBs","cGs","sRb"],cl:["Due triangoli si trovano in angoli opposti: quello verde grande è in alto a destra, quello blu piccolo in basso a sinistra.","Il cerchio rosso grande è sopra il triangolo blu.","Fra il cerchio rosso e il triangolo verde c’è un quadrato giallo piccolo.","Sotto il quadrato giallo c’è un cerchio verde piccolo.","L’ultima casella contiene un quadrato rosso grande."]},
+{r:3,c:3,a:["sBs","cYb","tGs","tRb","sGb","cRs","cGb","tYs","sYb"],cl:["Il quadrato verde grande occupa il centro della griglia.","La riga centrale inizia con un triangolo rosso grande e termina con un cerchio rosso piccolo.","Il cerchio giallo grande è immediatamente sopra il quadrato verde.","In alto a sinistra si trova un quadrato blu piccolo, in alto a destra un triangolo verde piccolo.","Nella riga inferiore, il triangolo giallo piccolo è fra il cerchio verde grande e il quadrato giallo grande, in quest’ordine."]},
+{r:2,c:3,a:["cBs","tYb","sRs","sGb","cRb","tGs"],cl:["In alto al centro c’è il triangolo giallo grande.","In quella stessa riga, il cerchio blu piccolo non è alla sua destra.","Il quadrato rosso piccolo è nella casella rimasta della prima riga.","Il quadrato verde grande si trova sotto il cerchio blu.","Il cerchio rosso grande non è in un angolo; il triangolo verde piccolo occupa l’ultima casella."]},
+{r:3,c:3,a:["tBb","sRs","cYb","sYb","cGs","tRb","cBs","tGs","sGb"],cl:["Al centro c’è un cerchio verde piccolo.","Sopra e sotto al centro si trovano, nell’ordine, un quadrato rosso piccolo e un triangolo verde piccolo.","Il triangolo blu grande e il quadrato verde grande sono su angoli opposti; il triangolo è in alto.","Il cerchio giallo grande è a destra del quadrato rosso, il cerchio blu piccolo a sinistra del triangolo verde.","Fra le due caselle libere, il triangolo rosso grande è a destra del cerchio verde; il quadrato giallo grande è a sinistra."]},
+{r:2,c:3,a:["tRs","cGb","sYs","cYb","sRb","tBs"],cl:["Il cerchio verde grande non occupa un angolo e si trova in alto.","Il quadrato rosso grande è nell’altra casella che non è un angolo.","Alla sinistra del cerchio verde c’è il triangolo rosso piccolo; sotto di esso c’è il cerchio giallo grande.","Le due forme rimanenti sono un quadrato giallo piccolo e un triangolo blu piccolo: il quadrato è sopra il triangolo."]},
+{r:3,c:3,a:["cRs","tGb","sBs","sYb","cBb","tYs","tRb","sGs","cYb"],cl:["Il cerchio blu grande è al centro.","Il triangolo verde grande e il quadrato verde piccolo sono allineati con il cerchio blu: il triangolo è sopra, il quadrato sotto.","Nella colonna sinistra il quadrato giallo grande sta fra il cerchio rosso piccolo e il triangolo rosso grande; il cerchio è più in alto.","Nella colonna destra il triangolo giallo piccolo sta fra un quadrato blu piccolo e un cerchio giallo grande; il cerchio è più in basso."]},
+{r:3,c:3,a:["sRs","cGb","tYs","tBb","sYb","cRs","cGs","tRb","sBs"],cl:["Il quadrato giallo grande è equidistante dai quattro angoli.","Il cerchio verde grande è sopra il quadrato giallo, il triangolo rosso grande è sotto.","In alto, il quadrato rosso piccolo è a sinistra del cerchio verde e il triangolo giallo piccolo a destra.","A sinistra del centro c’è il triangolo blu grande; a destra il cerchio rosso piccolo.","In basso, il cerchio verde piccolo non è alla destra del triangolo rosso. Il quadrato blu piccolo completa la griglia."]},
+{r:3,c:3,a:["tYs","sBb","cRs","cYb","tGb","sGs","sRb","cBs","tRb"],cl:["Il triangolo verde grande occupa il centro.","Due quadrati, blu grande e rosso grande, sono rispettivamente sopra il centro e in basso a sinistra.","Il cerchio blu piccolo è accanto al quadrato rosso grande, ma non sopra.","Il triangolo giallo piccolo è sopra il cerchio giallo grande, che è a sinistra del centro.","In alto a destra si trova il cerchio rosso piccolo; sotto di esso il quadrato verde piccolo.","Il triangolo rosso grande occupa l’unica casella ancora libera."]},
+{r:3,c:3,a:["cBb","tRs","sGb","sYs","cRb","tGb","tBs","sRb","cYs"],cl:["Nel centro della matrice c’è un cerchio rosso grande.","Il triangolo rosso piccolo e il quadrato rosso grande sono ai suoi due lati verticali: il triangolo è più in alto.","Il cerchio blu grande si trova nell’angolo sopra il quadrato giallo piccolo, che è a sinistra del centro.","Sotto il quadrato giallo piccolo c’è il triangolo blu piccolo.","La colonna destra contiene, dall’alto al basso, un quadrato verde grande, un triangolo verde grande e un cerchio giallo piccolo."]}
+];
+const mosaic=[
+{n:2,a:["RW0","RW1","RW3","RW2"]},
+{n:3,a:["RW2","R","RW3","W","RW0","R","RW1","W","RW2"]},
+{n:3,a:["BY0","YB1","GB0","GY3","BG2","YG1","RB2","YR3","BR0"]},
+{n:3,a:["RW0","W","RW1","R","RW2","R","RW3","W","RW2"]},
+{n:3,a:["BG2","GY3","BG3","BY1","YG0","BY0","GB1","GY2","GB0"]},
+{n:3,a:["R","RW1","W","RW3","R","RW1","W","RW3","R"]},
+{n:4,a:["BY2","BY3","YG2","YG3","BY1","BY0","YG1","YG0","RG2","RG3","BR2","BR3","RG1","RG0","BR1","BR0"]},
+{n:3,a:["RW2","RW3","W","RW1","R","RW3","W","RW1","RW0"]},
+{n:4,a:["GY0","BG1","BG0","GY1","YG2","BY2","BY3","YG3","YG1","RB1","RB0","YG0","GY3","BR3","BR2","GY2"]},
+{n:3,a:["RW0","R","RW1","RW3","W","RW2","RW0","R","RW1"]},
+{n:4,a:["RB0","RB1","YG2","YG1","BG3","BG2","BY0","BY3","BY1","BY2","BG0","BG1","YG3","YG0","RB3","RB2"]},
+{n:4,a:["RW2","RW3","RW2","RW3","RW1","RW0","RW1","RW0","W","RW2","RW3","W","R","RW1","RW0","R"]},
+{n:4,a:["GY2","GY3","BR2","BR3","YG1","BG2","BG3","RB0","YR2","BG1","BG0","RY3","RY1","RY0","YR1","YR0"]},
+{n:4,a:["BY0","GB1","GB0","BY1","RY3","YG2","YG3","RY2","RY0","YG1","YG0","RY1","BY3","GB2","GB3","BY2"]}
+];
+const days=[
+["Gli indizi","Ciao {nome}! Oggi inauguriamo le nostre missioni. Non serve fare presto: mi interessa vedere quanto riesci a ragionare prima di rispondere. Pronta?","Brava per esserti messa in gioco! La prossima volta raccontami quale indizio ti è stato più utile.","Livia entra in biblioteca con un libro nello zaino. Sul bancone vede un cartello: «Restituzioni entro venerdì». Controlla la data sul telefono e si mette in fila.",[
+["Dove si trova Livia?",["In biblioteca","In libreria","In classe"],0,0,"Lo dice la prima frase."],
+["Perché probabilmente si mette in fila?",["Per restituire il libro","Per comprare un telefono","Per cercare un giocattolo"],0,1,"Il libro, il cartello e la fila suggeriscono la restituzione."],
+["Possiamo sapere se Livia ha letto tutto il libro?",["Sì, certamente","No, il testo non lo dice","Sì, perché è venerdì"],1,2,"Avere un libro nello zaino non significa averlo finito."],
+["Se volessi sapere se ha restituito il libro in tempo, quale informazione ti servirebbe?",null,null,2,"Per esempio il giorno in cui si trova in biblioteca (o la data effettiva di restituzione)."]]],
+["Prima e dopo","Eccoti, {nome}! Oggi ti sfido con le parole che cambiano l’ordine delle cose: prima, dopo, sopra, sotto. Tienile d’occhio, sono furbe!","Hai fatto un bel lavoro. Ricordati: mettere in ordine gli indizi è già metà della soluzione.","Prima di uscire, Diego deve mettere la merenda nello zaino. Dopo aver raggiunto la fermata, si accorge di aver lasciato la merenda sul tavolo.",[
+["Che cosa doveva fare prima di uscire?",["Mettere la merenda nello zaino","Raggiungere la fermata","Telefonare al papà"],0,0,"È scritto nella prima frase."],
+["Quando si accorge della dimenticanza?",["Prima di uscire","Dopo essere arrivato alla fermata","Mentre fa merenda"],1,0,"La seconda frase indica esattamente quando."],
+["La merenda è nello zaino?",["Sì","No","Non possiamo saperlo"],1,1,"Diego si accorge di averla lasciata sul tavolo."],
+["Quale soluzione potrebbe trovare Diego? Proponine una.",null,null,1,"Potrebbe tornare a prenderla se ha tempo, oppure chiedere un aiuto. Non sappiamo quale sceglierà."]]],
+["Occhio ai dettagli","Ciao {nome}! Oggi ti ho preparato qualche trabocchetto gentile: le risposte sembrano simili, ma una parola può cambiare tutto. Leggi fino in fondo.","Ti lascio una missione segreta: oggi cerca una parola importante in una frase che senti o leggi.","Tutti i bambini del gruppo hanno scelto un laboratorio, tranne Nina e Leo. Alcuni hanno scelto pittura, gli altri musica.",[
+["Nina ha scelto un laboratorio?",["Sì","No","Solo musica"],1,0,"È una delle due eccezioni."],
+["Leo e Nina hanno scelto lo stesso laboratorio?",["Sì, pittura","Sì, musica","Nessuno dei due ne ha scelto uno"],2,1,"Non hanno scelto alcun laboratorio, quindi non ne condividono uno."],
+["Possiamo sapere quanti bambini faranno pittura?",["Due","Tutti","Non abbiamo il numero"],2,2,"«Alcuni» non specifica una quantità esatta."],
+["Che cosa dovrei aggiungere alla frase per farti capire quanti faranno musica?",null,null,2,"Per esempio il numero di chi ha scelto musica, oppure totale del gruppo e numero di chi ha scelto pittura."]]],
+["La scatola misteriosa","Buongiorno {nome}! Oggi inizia la caccia alle possibilità. Quando una risposta non può funzionare, eliminala: non occorre indovinare!","Ottimo: escludere le possibilità impossibili è una strategia da vera investigatrice.","Ci sono tre scatole: rossa, verde e gialla. Ognuna contiene un solo tipo di materiale. I pennelli non sono nella rossa. La gialla contiene solo pastelli. Tutti i pennelli sono in una delle scatole.",[
+["Dove sono i pennelli?",["Nella verde","Nella gialla","Nella rossa"],0,1,"La rossa è esclusa; la gialla contiene solo pastelli. Rimane la verde."],
+["Quale scatola contiene pastelli?",["La verde","La gialla","La rossa"],1,0,"È indicato esplicitamente."],
+["Possiamo sapere cosa contiene la scatola rossa?",["Sì, forbici","Sì, pennarelli","No"],2,2,"Sappiamo solo cosa non contiene."],
+["Quali due indizi hai usato per trovare i pennelli?",null,null,1,"Non sono nella rossa; la gialla contiene soltanto pastelli."]]],
+["Le intenzioni","Ciao {nome}! Oggi non basta sapere che cosa fanno le persone: prova anche a capire perché potrebbero farlo. Non tutte le ipotesi sono certezze!","Hai pensato alle intenzioni senza confonderle con i fatti. È un ottimo allenamento.","Alla festa, Fabio nota un compagno seduto da solo. Si avvicina con due bicchieri d’acqua e si siede accanto a lui, anche se i suoi amici continuano a giocare.",[
+["Con quanti bicchieri si avvicina Fabio?",["Uno","Due","Tre"],1,0,"Il testo dice due."],
+["Perché probabilmente si siede vicino al compagno?",["Vuole fargli compagnia","Vuole prendere la sua sedia","È obbligato dal testo"],0,1,"Il compagno è solo e Fabio si avvicina con due bicchieri."],
+["Sappiamo se il compagno è triste?",["Sì","No","Certamente arrabbiato"],1,2,"Essere seduti da soli non significa necessariamente essere tristi."],
+["Trova un’altra spiegazione plausibile per il gesto di Fabio.",null,null,1,"Potrebbe voler chiacchierare, offrire acqua o chiedergli qualcosa."]]],
+["Il passaggio di mano","Ehi {nome}! Oggi giochiamo con libri, prestiti e oggetti che passano da una persona all’altra. Se ti perdi, ricostruisci i passaggi uno per volta.","Brava! Quando una frase ha tante persone, seguire il percorso dell’oggetto aiuta tantissimo.","Giada ha ricevuto un fumetto da Sara per il compleanno. Giada lo ha prestato ad Anna, che ieri lo ha restituito a Giada.",[
+["Chi ha fatto il regalo?",["Anna","Giada","Sara"],2,0,"Il fumetto è stato ricevuto da Sara."],
+["Chi ha il fumetto adesso?",["Giada","Anna","Sara"],0,1,"Anna lo ha restituito a Giada."],
+["Di chi è il fumetto?",["Di Giada","Di Anna","Di Sara"],0,1,"Era un regalo per Giada, non per Anna."],
+["Possiamo sapere se Anna lo ha letto per intero?",null,null,2,"No. Il testo racconta che lo ha preso in prestito e restituito, ma non quanto abbia letto."]]],
+["Metà percorso","Siamo già a metà, {nome}! Oggi voglio che ti fermi un istante prima del controllo: confronta quello che hai fatto con la consegna, senza correre.","Metà delle missioni è fatta. Mi raccomando: sono i ragionamenti, non la velocità, a interessarmi.","Da stamattina piove. Prima di partire per la gita, la maestra chiede ai bambini di portare l’impermeabile. Tommaso lo infila nel suo zaino, mentre Elisa prende un ombrello.",[
+["Chi prende l’ombrello?",["Tommaso","Elisa","La maestra"],1,0,"Lo dice l’ultima parte."],
+["Perché la maestra chiede l’impermeabile?",["Probabilmente per ripararsi dalla pioggia","Per fare un disegno","Per la neve"],0,1,"Piove e l’impermeabile protegge dalla pioggia."],
+["La gita è stata annullata?",["Sì, certamente","No, certamente","Non si può sapere"],2,2,"Il testo non racconta che cosa sia stato deciso."],
+["Quale informazione distinguerebbe una gita prevista da una realmente svolta?",null,null,2,"Sapere se e quando il gruppo è partito, oppure se la gita è stata rinviata."]]],
+["Le eccezioni","Ciao {nome}! Mettiti il cappello da detective: oggi alcune informazioni valgono per molti, ma non per tutti. Occhio alle eccezioni.","Hai allenato l’attenzione alle parole piccole ma potentissime. Alla prossima missione!","Nella squadra di pallavolo tutti, tranne Emma, portano le scarpe bianche. Due giocatrici portano anche i calzettoni blu. Emma porta scarpe nere.",[
+["Di che colore sono le scarpe di Emma?",["Bianche","Nere","Blu"],1,0,"È scritto nell’ultima frase."],
+["Possiamo dire che nessuna giocatrice ha scarpe bianche?",["Sì","No","Solo se Emma le cambia"],1,1,"Tutte le altre hanno scarpe bianche."],
+["Emma porta i calzettoni blu?",["Sì, sicuramente","No, sicuramente","Non è specificato"],2,2,"Non conosciamo l’identità delle due giocatrici."],
+["Spiega la differenza tra «tutti tranne Emma» e «nessuno».",null,null,1,"Nel primo caso le altre persone hanno quella caratteristica; nel secondo non la possiede alcuna persona."]]],
+["Due spiegazioni","Ciao {nome}! Oggi ti chiedo di essere anche un po’ creativa. Quando una storia non ci dà tutte le informazioni, possiamo trovare più spiegazioni sensate.","Quando hai trovato più ipotesi, hai allenato la flessibilità. Non dimenticare di controllare che siano compatibili con gli indizi.","In palestra, Sofia apre il borsone, guarda dentro e sospira. Poi raggiunge l’allenatrice e le parla sottovoce. L’allenatrice le indica lo scaffale degli oggetti di riserva.",[
+["Dove Sofia va dopo aver aperto il borsone?",["Dall’allenatrice","Allo scaffale immediatamente","A casa"],0,0,"È scritto nel secondo periodo."],
+["Che cosa potrebbe essere successo?",["Le manca qualcosa per allenarsi","Ha già finito l’allenamento","Non sa dove sia la palestra"],0,1,"Il borsone, il sospiro e lo scaffale di riserva sostengono questa ipotesi."],
+["Sappiamo quale oggetto le manca?",["Il pallone","Le scarpe","Non lo sappiamo"],2,2,"Non viene indicato alcun oggetto."],
+["Proponi due oggetti diversi che potrebbe aver dimenticato.",null,null,1,"Per esempio una maglietta e un paio di scarpe; sono ipotesi, non fatti."]]],
+["Il filo logico","Ehi {nome}! Oggi ti lascio un consiglio: se una consegna sembra un groviglio, risolvi prima la parte di cui sei più sicura e poi vai avanti.","Quando ti fermi e ricostruisci il filo, anche gli enigmi più ingarbugliati diventano gestibili.","Nora dice che è arrivata prima di Eva. Eva è arrivata prima di Pietro. I tre sono arrivati in momenti diversi.",[
+["Chi è arrivato prima di Eva?",["Nora","Pietro","Nessuno"],0,0,"Nora lo dice direttamente."],
+["Chi è arrivato per ultimo fra i tre?",["Eva","Pietro","Nora"],1,1,"Nora precede Eva, che precede Pietro."],
+["Possiamo sapere quanti minuti sono passati tra Nora e Pietro?",["Sì, due","Sì, dieci","No"],2,2,"L’ordine non indica una durata."],
+["Descrivi l’ordine usando le parole prima, poi e infine.",null,null,1,"Prima Nora, poi Eva, infine Pietro."]]],
+["Parole precise","Ciao {nome}! Oggi ci divertiamo a fare le precisine: ogni parola conta. Cerca la differenza tra quello che sai e quello che puoi soltanto immaginare.","Mi piace quando ti fermi a dire «non lo so, perché manca un indizio». È una risposta intelligente.","Al chiosco ci sono soltanto succhi di mela e di pera. Luca prende due succhi dello stesso gusto, Mia ne compra uno di pera. Luca non prende succhi di mela.",[
+["Che cosa compra Mia?",["Un succo di pera","Due succhi di mela","Un succo di mela"],0,0,"È scritto nella prima parte."],
+["Di che gusto sono i succhi di Luca?",["Mela","Pera","Uno per gusto"],1,1,"Ci sono solo due gusti e Luca non prende mela."],
+["Sappiamo se Luca beve entrambi i succhi?",["Sì","No, ne regala uno","Non lo sappiamo"],2,2,"Comprare due succhi non significa berli entrambi."],
+["Che cosa cambierebbe se al chiosco ci fosse anche succo d’arancia?",null,null,1,"Non potremmo più stabilire il gusto scelto da Luca: potrebbe essere pera oppure arancia."]]],
+["La prova degli indizi","Bentornata {nome}! Ti propongo una sfida: per ogni risposta, cerca l’indizio che la sostiene. Se non lo trovi, forse stai facendo un’ipotesi.","Che bel lavoro! Tieni a mente la domanda: «Da quale indizio l’ho capito?»","Emma ha prenotato un biglietto per lo spettacolo delle 17. Alle 16.50 arriva davanti al teatro e vede un cartello: «Lo spettacolo delle 17 inizierà con trenta minuti di ritardo». Decide di aspettare nell’atrio.",[
+["Per quale spettacolo ha il biglietto?",["Per quello delle 17","Per quello delle 16.50","Per quello delle 18"],0,0,"È scritto all’inizio."],
+["A che ora è previsto ora l’inizio?",["16.30","17.30","18.30"],1,1,"Trenta minuti dopo le 17 significa 17.30."],
+["Emma entrerà sicuramente in sala alle 17.30?",["Sì","No","Non possiamo esserne certi"],2,2,"L’inizio previsto non stabilisce quando Emma entrerà né esclude cambiamenti."],
+["Perché Emma potrebbe aver deciso di aspettare nell’atrio?",null,null,1,"Probabilmente vuole rimanere nei pressi del teatro fino all’inizio dello spettacolo."]]],
+["Incroci di informazioni","Ciao {nome}! La nostra penultima missione! Oggi prova a unire informazioni che trovi in punti diversi. A volte una sola frase non è sufficiente.","Ancora una missione e poi mi racconterai le tue strategie preferite!","Al torneo, tre squadre — Falchi, Orsi e Lupi — indossano maglie di tre colori diversi: rosso, blu e verde. I Falchi non hanno la maglia blu. Gli Orsi vestono di rosso.",[
+["Di che colore sono le maglie degli Orsi?",["Rosse","Blu","Verdi"],0,0,"È scritto nell’ultimo periodo."],
+["Di che colore vestono i Falchi?",["Rosso","Verde","Blu"],1,1,"Non sono blu e il rosso appartiene agli Orsi."],
+["Quale squadra veste di blu?",["Falchi","Orsi","Lupi"],2,1,"Restano il blu e i Lupi."],
+["Possiamo dedurre quale squadra vincerà il torneo?",null,null,2,"No. Le informazioni riguardano il colore delle maglie, non il gioco o i risultati."]]],
+["Gran finale","Eccoci {nome}, ultima missione! Oggi voglio vederti usare tutte le strategie che abbiamo provato. Prima di controllare, fai un bel respiro e fidati del tuo ragionamento.","Ce l’hai fatta! Quando ci vediamo mi racconterai quale tipo di sfida ti è piaciuto e quale ti ha fatto spremere di più le meningi. Sono curiosa!","Sara, Luca e Ada hanno ciascuno un animale diverso: gatto, coniglio e tartaruga. Luca non ha un animale con il pelo. Ada non ha il gatto. Sara lascia una ciotola di croccantini accanto alla porta.",[
+["Quale animale ha Luca?",["Gatto","Tartaruga","Coniglio"],1,1,"La tartaruga è l’unico dei tre animali senza pelo."],
+["Quale animale ha Ada?",["Coniglio","Gatto","Tartaruga"],0,1,"Non ha il gatto e la tartaruga appartiene a Luca."],
+["Il gatto di Sara è sicuramente in casa?",["Sì, perché c’è la ciotola","No, perché è fuori","Non possiamo saperlo"],2,2,"La ciotola non indica dove si trovi il gatto."],
+["Spiegami come hai ricostruito la proprietà dei tre animali.",null,null,1,"Luca ha la tartaruga; Ada non ha il gatto, quindi ha il coniglio; a Sara rimane il gatto."]]]
+];
+const KEY="missioni-menti-curiose-v1";
+const initial={name:"",active:null,records:{}};
+let saved;try{saved=JSON.parse(localStorage.getItem(KEY))||initial}catch{saved=initial}
+let state={...initial,...saved};state.records=state.records||{};
+let param=new URLSearchParams(location.hash.slice(1));if(param.get("nome")){state.name=param.get("nome").trim().slice(0,30);history.replaceState(null,"",location.pathname+location.search)}
+let current=null,selected=null,feedback="",good=false,drag=null,suppress=0;
+const app=document.getElementById("app"), dlg=document.getElementById("nameDialog");
+const escapeHTML=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
+const pname=()=>state.name||"esploratrice";
+function message(s){return escapeHTML(s.replaceAll("{nome}",pname()))}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
+save();
+function rng(seed){return ()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}}
+function shuffle(a,r){for(let i=a.length-1;i>0;i--){let j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const shapePalette=Array.from("bs").flatMap(size=>Array.from("stc").flatMap(form=>Array.from("RBGY").map(color=>form+color+size)));
+function createBoard(day,kind){
+ const p=kind==="spatial"?spatial[day]:mosaic[day],rand=rng((day+1)*31579+(kind==="spatial"?63:83));
+ let list=kind==="spatial"?[...shapePalette]:p.a.map(x=>x.length===3?x.slice(0,2)+Math.floor(rand()*4):x);
+ if(kind!=="spatial"){
+  let cols=p.a.every(x=>/^[RW]+[0-3]?$/.test(x))?"RW":"RBGY";
+  let extra=p.n===2?3:p.n===3?5:7;
+  for(let i=0;i<extra;i++){let a=cols[Math.floor(rand()*cols.length)],b=cols[Math.floor(rand()*cols.length)];list.push(a===b?a:a+b+Math.floor(rand()*4))}
+ }
+ return {pieces:(kind==="spatial"?list:shuffle(list,rand)).map((code,id)=>({id,code})),cells:Array(p.a.length).fill(null),solved:false,attempts:0};
+}
+function ensure(d){
+ if(!state.records[d])state.records[d]={stage:0,spatial:createBoard(d,"spatial"),mosaic:createBoard(d,"mosaic"),questions:[],done:false};
+ const record=state.records[d],board=record.spatial;
+ // Extend an older saved puzzle without changing its existing placements or piece IDs.
+ if(board.pieces.length<shapePalette.length){
+  let nextId=Math.max(-1,...board.pieces.map(p=>p.id))+1;
+  for(let code of shapePalette)if(!board.pieces.some(p=>p.code===code))board.pieces.push({id:nextId++,code});
+ }
+ return record;
+}
+const rec=()=>ensure(current);
+function focusTop(){window.scrollTo({top:0,behavior:"instant"})}
+function home(){current=null;selected=null;feedback="";state.active=null;save();render();focusTop()}
+function start(d){current=d;state.active=d;ensure(d);selected=null;feedback="";save();render();focusTop()}
+function setStage(stage){rec().stage=stage;selected=null;feedback="";good=false;save();render();focusTop()}
+function full(){if(document.fullscreenElement){document.exitFullscreen?.();return}if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});else alert("Su questo dispositivo puoi aprire l’attività dal browser a schermo intero.")}
+function header(){return '<header class="top"><div class="brand"><div class="brandmark" aria-hidden="true">✦</div><span>Missioni per menti curiose</span></div><div class="top-actions"><button class="ghost small" data-act="name" title="Personalizza il saluto">✎ <span class="label">Nome</span></button><button class="ghost small" data-act="fullscreen" title="Schermo intero">⛶ <span class="label">Schermo intero</span></button></div></header>'}
+function greet(s){return '<div class="message"><div class="avatar" aria-hidden="true">F</div><div class="msgbody"><span class="mini muted">Un messaggio da Francesca</span><p>'+message(s)+'</p><div class="signature">Francesca ♥</div></div></div>'}
+function homeView(){
+ let count=days.filter((_,i)=>state.records[i]?.done).length;let next=days.findIndex((_,i)=>!state.records[i]?.done);if(next<0)next=0;
+ return header()+'<section class="hero"><div><p class="eyebrow">14 giorni · 3 sfide al giorno</p><h1>Ciao, '+escapeHTML(pname())+'!</h1><p>Un piccolo appuntamento con me ogni giorno. Usa gli indizi, costruisci mosaici e scopri quanto può essere divertente ragionare.</p><button class="btn" data-day="'+next+'">'+(count===14?"Ricomincia una missione":"Vai alla missione "+(next+1))+' →</button></div><div class="hero-art" aria-hidden="true">'+Array(9).fill('<div class="arttile"></div>').join("")+'</div></section><div class="section-head"><h2>Le tue missioni</h2><strong class="mini">'+count+' / 14 completate</strong></div><div class="progress" role="progressbar" aria-valuenow="'+count+'" aria-valuemax="14" aria-valuemin="0"><i style="width:'+count/14*100+'%"></i></div><div class="daygrid" style="margin-top:14px">'+days.map((d,i)=>'<button data-day="'+i+'" class="daycard '+(state.records[i]?.done?"done":i===next?"next":"")+'"><span class="daynum">Giorno '+(i+1)+'</span><strong>'+escapeHTML(d[0])+'</strong><span class="daystatus">'+(state.records[i]?.done?"✓ Fatto":i===next?"Continua →":state.records[i]?"Iniziata":"Da esplorare")+'</span></button>').join("")+'</div><p class="footer">Procedi al tuo ritmo. Puoi sempre riprendere o rivedere una missione. I progressi rimangono in questo browser.</p>';
+}
+function dayHeader(stage){return header()+'<div class="heading"><button class="ghost" data-act="home" aria-label="Torna alle missioni">←</button><div><div class="eyebrow">Giorno '+(current+1)+' di 14</div><h1>'+escapeHTML(days[current][0])+'</h1></div></div><div class="stepbar">'+["Indizi spaziali","Mosaico","Parole e logica"].map((x,i)=>'<div class="step '+(i===stage?"active":i<stage?"done":"")+'">'+(i<stage?"✓ ":"")+x+'</div>').join("")+'</div>'}
+const shapeNames={s:"quadrato",c:"cerchio",t:"triangolo"};
+const tri=["polygon(0 0,100% 0,0 100%)","polygon(0 0,100% 0,100% 100%)","polygon(100% 0,100% 100%,0 100%)","polygon(0 0,100% 100%,0 100%)"];
+function label(code,kind){return kind==="spatial"?shapeNames[code[0]]+" "+CN[code[1]]+" "+(code[2]==="b"?"grande":"piccolo"):code.length===1?"Mattonella "+CN[code]:"Mattonella "+CN[code[0]]+" e "+CN[code[1]]}
+function graphic(code,kind){
+ if(!code)return "";
+ if(kind==="spatial")return '<div class="tile"><span class="shape '+({s:"square",c:"circle",t:"triangle"}[code[0]])+' '+(code[2]==="b"?"big":"small")+'" style="background:'+COLORS[code[1]]+'"></span></div>';
+ if(code.length===1)return '<div class="tile" style="background:'+COLORS[code]+'"></div>';
+ return '<div class="tile" style="background:'+COLORS[code[1]]+'"><span class="half" style="background:'+COLORS[code[0]]+';clip-path:'+tri[+code[2]]+'"></span></div>';
+}
+function boardHTML(p,b,kind,model=false){
+ let r=p.r||p.n,c=p.c||p.n;
+ return '<div class="board '+(model?"model":"")+'" style="--rows:'+r+';--cols:'+c+'" role="'+(model?"img":"group")+'" aria-label="'+(model?"Modello da riprodurre":"Matrice di lavoro")+'">'+p.a.map((code,i)=>{
+ if(model)return '<div class="cell">'+graphic(code,kind)+'</div>';
+ let id=b.cells[i],piece=b.pieces.find(x=>x.id===id);let chosen=piece&&selected===id;
+ return '<button class="cell '+(piece?"occupied":"")+' '+(chosen?"selected":"")+'" data-cell="'+i+'" '+(piece?'data-piece="'+id+'"':'')+' aria-label="Riga '+(Math.floor(i/c)+1)+', colonna '+(i%c+1)+(piece?', '+label(piece.code,kind):', vuota')+'">'+graphic(piece?.code,kind)+'</button>';
+ }).join("")+'</div>'
+}
+function trayHTML(b,kind){
+ const pieceButton=(x,used=false)=>'<button class="piece '+(used?"used":selected===x.id?"selected":"")+'" '+(used?'disabled':'data-piece="'+x.id+'"')+' aria-label="'+label(x.code,kind)+(used?", già posizionato":"")+'" aria-pressed="'+(!used&&selected===x.id)+'">'+graphic(x.code,kind)+'</button>';
+ if(kind==="mosaic")return '<div class="tray" data-tray>'+b.pieces.filter(x=>!b.cells.includes(x.id)).map(x=>pieceButton(x)).join("")+'</div>';
+ return '<div class="tray shape-tray" data-tray>'+["b","s"].map(size=>'<div class="shape-tray-row"><div class="shape-tray-label">'+(size==="b"?"FORME GRANDI":"FORME PICCOLE")+'</div><div class="shape-options">'+shapePalette.filter(code=>code[2]===size).map(code=>{let p=b.pieces.find(x=>x.code===code);return pieceButton(p,b.cells.includes(p.id))}).join("")+'</div></div>').join("")+'</div>';
+}
+function boardView(kind){
+ let stage=kind==="spatial"?0:1,p=kind==="spatial"?spatial[current]:mosaic[current],b=rec()[kind],isM=kind==="mosaic",remaining=b.cells.filter(i=>i==null).length,chosen=b.pieces.find(x=>x.id===selected);
+ let instructions=isM?"Osserva il modello e ricostruiscilo. Ci sono anche mattonelle che non servono.":"Leggi gli indizi e disponi nella matrice le forme giuste. Scegli fra tutte le forme disponibili: alcune non ti serviranno.";
+ const messageBox=stage===0?greet(days[current][1]):"";
+ let left=isM?'<div class="board-wrap"><div class="task-label">Modello</div>'+boardHTML(p,b,kind,true)+'</div>':'<div><div class="task-label">I tuoi indizi</div><ul class="clues">'+p.cl.map(x=>'<li>'+escapeHTML(x)+'</li>').join("")+'</ul></div>';
+ return dayHeader(stage)+messageBox+'<section class="panel"><h2 class="task-title">'+(isM?"Ricostruisci il mosaico":"Segui gli indizi")+'</h2><p class="lead">'+instructions+'</p><div class="task-layout '+(isM?"":"spatial")+'">'+left+'<div class="board-wrap"><div class="task-label">La tua matrice</div>'+boardHTML(p,b,kind)+'<div class="mini muted" style="margin-top:8px">'+(remaining===0?"Matrice completa":remaining+" "+(remaining===1?"casella libera":"caselle libere"))+'</div></div></div><div class="section-head"><strong>'+ (isM?"Le tue mattonelle":"Le tue forme")+'</strong><span class="mini muted">Trascina o tocca, poi scegli la casella</span></div>'+trayHTML(b,kind)+'<div class="controls">'+(isM?'<button class="ghost" data-act="rotate" '+(!chosen||chosen.code.length===1?"disabled":"")+' title="Ruota la mattonella selezionata">↻ Ruota</button>':'')+'<button class="ghost" data-act="remove" '+(!chosen||!b.cells.includes(chosen.id)?"disabled":"")+'>↩ Togli il pezzo</button><button class="ghost" data-act="resetboard">Ricomincia</button></div><div class="feedback '+(good?"good":"")+'" aria-live="polite">'+feedback+'</div><div class="bottom"><button class="ghost" data-act="back">'+(stage===0?"← Calendario":"← Indizi spaziali")+'</button><button class="btn" data-act="'+(b.solved?"nextstage":"checkboard")+'" '+(!b.solved&&remaining>0?"disabled":"")+'>'+(b.solved?"Prosegui →":"Controlla la mia matrice")+'</button></div></section>';
+}
+const canon=x=>x?.length!==3?x:x[0]<x[1]?x:x[1]+x[0]+((+x[2]+2)%4);
+function currentKind(){return rec().stage===0?"spatial":"mosaic"}
+function boardState(){return rec()[currentKind()]}
+function place(id,to){
+ let b=boardState(),from=b.cells.indexOf(id),old=b.cells[to];if(from===to){selected=id;render();return}
+ if(from>=0)b.cells[from]=old;else if(old!==null)selected=null;
+ b.cells[to]=id;selected=null;changed(b);
+}
+function remove(id){let b=boardState(),at=b.cells.indexOf(id);if(at>=0)b.cells[at]=null;selected=null;changed(b)}
+function changed(b){b.solved=false;feedback="";good=false;save();render()}
+function checkBoard(){
+ let kind=currentKind(),b=boardState(),p=kind==="spatial"?spatial[current]:mosaic[current];b.attempts++;
+ let matches=p.a.filter((code,i)=>{let actual=b.pieces.find(x=>x.id===b.cells[i])?.code;return kind==="mosaic"?canon(code)===canon(actual):code===actual}).length;
+ b.solved=matches===p.a.length;good=b.solved;
+ feedback=b.solved?"<strong>Ci sei riuscita!</strong> La matrice coincide con "+(kind==="mosaic"?"il modello.":"tutti gli indizi."):"<strong>Non coincide ancora tutto.</strong> "+(b.attempts===1?(kind==="mosaic"?"Osserva i contorni e i colori. Controlla se è necessario ruotare qualche mattonella.":"Rileggi gli indizi uno alla volta: controlla posizione, colore, forma e dimensione."):"Hai sistemato correttamente "+matches+" caselle su "+p.a.length+". Prova a individuare da sola le differenze.");
+ save();render();
+}
+const metas=[["È SCRITTO","La trovo direttamente nel testo."],["LO POSSO CAPIRE","Unisco gli indizi e ciò che so."],["NON LO POSSO SAPERE","Mancano informazioni."]];
+function verbalView(){
+ let d=days[current],qs=d[4],r=rec(),i=r.questions.findIndex(q=>!q?.done);if(i===-1)i=r.questions.length;if(i>=qs.length)return finishView();
+ let q=qs[i],a=r.questions[i]||(r.questions[i]={choice:null,meta:null,text:"",checked:false,done:false,tries:0});let open=!q[1],ready=(open?a.text.trim().length>0:a.choice!==null)&&a.meta!==null;
+ let correct=!open&&a.choice===q[2]&&a.meta===q[3];
+ return dayHeader(2)+'<section class="panel"><div class="row"><div class="task-label">Comprensione e ragionamento</div><div class="qprogress" aria-label="Domanda '+(i+1)+' di '+qs.length+'">'+qs.map((_,j)=>'<i class="'+(j<i?"done":j===i?"active":"")+'"></i>').join("")+'</div></div><div class="story">'+escapeHTML(d[3])+'</div><div class="mini muted">Domanda '+(i+1)+' di '+qs.length+'</div><div class="question">'+escapeHTML(q[0])+'</div>'+(open?'<textarea id="openAnswer" placeholder="Scrivi il tuo ragionamento…" rows="3" '+(a.checked?"readonly":"")+'>'+escapeHTML(a.text)+'</textarea>':'<div class="answers">'+q[1].map((x,j)=>'<button class="answer '+(a.choice===j?"chosen":"")+'" data-choice="'+j+'" '+(a.checked?"disabled":"")+'><span class="radio"></span>'+escapeHTML(x)+'</button>').join("")+'</div>')+'<div class="meta-label">Come puoi trovare la risposta?</div><div class="meta">'+metas.map((m,j)=>'<button data-meta="'+j+'" class="'+(a.meta===j?"selected":"")+'" '+(a.checked?"disabled":"")+'><strong>'+m[0]+'</strong>'+m[1]+'</button>').join("")+'</div>'+(a.checked?'<div class="feedback '+(correct||open&&a.meta===q[3]?"good":"")+'" aria-live="polite">'+(open?"<strong>Confronta il tuo ragionamento.</strong> ":correct?"<strong>Esatto!</strong> ":"<strong>Ragioniamo insieme.</strong> ")+escapeHTML(q[4])+"<br><strong>Tipo di indizio:</strong> "+metas[q[3]][0]+(open?"<br>La tua risposta può essere diversa e comunque sensata.":correct?"":"<br>Risposta attesa: "+escapeHTML(q[1][q[2]]))+'</div>':"")+'<div class="bottom"><button class="ghost" data-act="back">← Mosaico</button>'+(a.checked?'<button class="btn" data-act="nextquestion">'+(i===qs.length-1?"Concludi la missione":"Prossima domanda →")+'</button>':'<button class="btn" id="checkAnswer" data-act="checkanswer" '+(!ready?"disabled":"")+'>Controlla il mio ragionamento</button>')+'</div></section>'
+}
+function finishView(){let d=days[current];return header()+'<section class="panel finish"><div class="celebration">✓</div><h1>Missione '+(current+1)+' completata!</h1><p class="muted">Tre sfide, tante strategie. Hai fatto lavorare davvero la tua testolina.</p>'+greet(d[2])+'<div class="bottom"><button class="ghost" data-act="home">Torna alle missioni</button><button class="ghost" data-act="replay">Ripeti questa giornata</button>'+(current<13?'<button class="btn" data-day="'+(current+1)+'">Prossima missione →</button>':'<button class="btn" data-act="home">Vedi il mio percorso →</button>')+'</div></section>'}
+function render(){if(current===null){app.innerHTML=homeView();return}let r=rec();app.innerHTML=r.done?finishView():r.stage===0?boardView("spatial"):r.stage===1?boardView("mosaic"):verbalView()}
+function currentQuestion(){let r=rec(),index=r.questions.findIndex(q=>!q?.done);if(index===-1)index=r.questions.length;return r.questions[index]}
+app.addEventListener("click",e=>{
+ if(Date.now()<suppress)return;
+ const t=e.target.closest("button");if(!t||t.disabled)return;let action=t.dataset.act;
+ if(t.dataset.day!=null){start(+t.dataset.day);return}
+ if(action==="home"){home();return}
+ if(action==="name"){document.getElementById("nameInput").value=state.name;dlg.showModal();return}
+ if(action==="fullscreen"){full();return}
+ if(current===null)return;
+ let r=rec();
+ if(action==="replay"){if(confirm("Vuoi ricominciare questa giornata? I progressi di questa giornata verranno azzerati.")){delete state.records[current];ensure(current);selected=null;feedback="";good=false;save();render();focusTop()}return}
+ if(action==="back"){r.stage===0?home():setStage(r.stage-1);return}
+ if(r.stage<2){
+  let b=boardState();
+  if(action==="checkboard"){checkBoard();return}
+  if(action==="nextstage"){if(b.solved)setStage(r.stage+1);return}
+  if(action==="resetboard"){if(confirm("Vuoi svuotare questa matrice e ricominciare?")){r[currentKind()]=createBoard(current,currentKind());selected=null;feedback="";good=false;save();render()}return}
+  if(action==="rotate"){let p=b.pieces.find(x=>x.id===selected);if(p&&p.code.length===3){p.code=p.code.slice(0,2)+((+p.code[2]+1)%4);changed(b)}return}
+  if(action==="remove"){if(selected!==null)remove(selected);return}
+  if(t.dataset.cell!=null){let to=+t.dataset.cell,old=b.cells[to];if(selected!==null&&selected!==old){place(selected,to);return}selected=old===selected?null:old;render();return}
+  if(t.dataset.piece!=null){let id=+t.dataset.piece;selected=selected===id?null:id;render();return}
+ }else if(!r.done){
+  let q=currentQuestion();if(!q)return;
+  if(t.dataset.choice!=null&&!q.checked){q.choice=+t.dataset.choice;save();render();return}
+  if(t.dataset.meta!=null&&!q.checked){q.meta=+t.dataset.meta;save();render();return}
+  if(action==="checkanswer"){q.checked=true;q.tries++;save();render();return}
+  if(action==="nextquestion"){q.done=true;if(r.questions.filter(x=>x.done).length>=days[current][4].length){r.done=true}save();render();focusTop();return}
+ }
+});
+app.addEventListener("input",e=>{if(e.target.id!=="openAnswer")return;let q=currentQuestion();q.text=e.target.value;save();document.getElementById("checkAnswer").disabled=!q.text.trim()||q.meta===null});
+document.getElementById("nameForm").addEventListener("submit",e=>{e.preventDefault();state.name=document.getElementById("nameInput").value.trim().slice(0,30);save();dlg.close();render()});
+document.getElementById("cancelName").addEventListener("click",()=>dlg.close());
+// Pointer drag (mouse, pen, touch); click/tap is an equivalent alternative.
+app.addEventListener("pointerdown",e=>{
+ if(current===null||rec().stage>=2||rec().done||e.button!==0)return;
+ let t=e.target.closest("[data-piece]");if(!t)return;
+ const id=+t.dataset.piece,p=boardState().pieces.find(x=>x.id===id);if(!p)return;
+ drag={id,pointer:e.pointerId,x:e.clientX,y:e.clientY,kind:currentKind(),code:p.code,ghost:null};
+});
+document.addEventListener("pointermove",e=>{
+ if(!drag||drag.pointer!==e.pointerId)return;
+ if(!drag.ghost&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<7)return;
+ if(!drag.ghost){drag.ghost=document.createElement("div");drag.ghost.className="dragghost";drag.ghost.innerHTML=graphic(drag.code,drag.kind);document.body.appendChild(drag.ghost)}
+ e.preventDefault();drag.ghost.style.left=e.clientX+"px";drag.ghost.style.top=e.clientY+"px";
+ document.querySelectorAll(".target").forEach(x=>x.classList.remove("target"));document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-cell]")?.classList.add("target");
+},{passive:false});
+function dragEnd(e,cancel=false){
+ if(!drag||drag.pointer!==e.pointerId)return;
+ let d=drag;drag=null;if(!d.ghost)return;
+ d.ghost.remove();document.querySelectorAll(".target").forEach(x=>x.classList.remove("target"));suppress=Date.now()+300;if(cancel)return;
+ let target=document.elementFromPoint(e.clientX,e.clientY),cell=target?.closest("[data-cell]");
+ if(cell){place(d.id,+cell.dataset.cell);return}
+ if(target?.closest("[data-tray]")){remove(d.id);return}
+ selected=d.id;render();
+}
+document.addEventListener("pointerup",e=>dragEnd(e));document.addEventListener("pointercancel",e=>dragEnd(e,true));
+if(Number.isInteger(state.active)&&state.active>=0&&state.active<14)current=state.active;
+render();
+</script></body></html>
